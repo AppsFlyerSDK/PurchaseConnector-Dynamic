@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PurchaseConnector",
-            url: "https://github.com/AppsFlyerSDK/appsflyer-apple-purchase-connector/releases/download/7.1.0/purchase-connector-dynamic.xcframework.zip",
-            checksum: "328d25e14b8f6d823ecf196f1c6c2256f7fcb911f99410a85db5e4a1826cd036"
+            url: "https://github.com/AppsFlyerSDK/appsflyer-apple-purchase-connector/releases/download/9.9.9/purchase-connector-dynamic.xcframework.zip",
+            checksum: "4cea4d888f657bf90f4591bbef5abdfc2b3f8923ab86aa07cc8ff20cdf7e46d6"
         ),
     ]
 )
